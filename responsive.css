@@ -1,0 +1,194 @@
+@media(max-width:1200px) {
+    .container {
+        padding-inline: 120px;
+    }
+}
+
+@media(max-width:1024px) {
+    .container {
+        padding-inline: 80px;
+    }
+
+    .popular-articles {
+        display: none;
+    }
+
+    .mathematics-column {
+        width: 100%;
+
+    }
+
+    .popular-articles {
+        display: none;
+    }
+}
+
+@media(max-width:768px) {
+    .container {
+        padding-inline: 50px;
+    }
+
+    .single-more-page {
+        padding: 88px 0 106px;
+    }
+
+    .single-header {
+        text-align: center;
+        font-size: 38px;
+        padding-bottom: 44px;
+    }
+
+    .popular-articles {
+        display: none;
+    }
+
+
+    .mathematics-column {
+        width: 100%;
+    }
+
+    .view-more-page {
+        padding: 46px 0 86px;
+    }
+
+    .view-header {
+        font-size: 22px;
+        padding-bottom: 44px;
+    }
+
+    .single-title-big {
+        font-size: 15px;
+    }
+
+    .title-small-column {
+        padding-block: 4px;
+    }
+
+    .single-title {
+        padding-bottom: 15px;
+    }
+
+    .single-image img {
+        padding-bottom: 15px;
+        width: 80%;
+        height: 100%;
+        min-width: 353px;
+        min-height: 233px;
+    }
+
+    .single-summary {
+        padding-bottom: 32px;
+    }
+
+    .single-summary p {
+        font-size: 14px;
+    }
+
+    .table-content {
+        width: 100%;
+        height: 100%;
+        padding: 20px 25px;
+        margin-bottom: 35px;
+    }
+
+    .single-content {
+        margin-bottom: 68px;
+    }
+
+    .single-content h3 {
+        font-size: 20px;
+    }
+
+    .single-content p,
+    .single-content li {
+        font-size: 14px;
+    }
+
+    .small-pin {
+        position: absolute;
+        left: 20px;
+        bottom: -79px;
+    }
+}
+
+@media(max-width:425px) {
+    .container {
+        padding-inline: 20px;
+    }
+
+    .single-page {
+        padding: 46px 0 86px;
+    }
+
+    .single-header {
+        font-size: 22px;
+        padding-bottom: 44px;
+    }
+
+
+    .mathematics-column {
+        width: 100%;
+    }
+
+    .view-more-page {
+        padding: 46px 0 86px;
+    }
+
+    .view-header {
+        font-size: 22px;
+        padding-bottom: 44px;
+    }
+
+    .single-title-big {
+        font-size: 15px;
+    }
+
+    .title-small-column {
+        padding-block: 4px;
+    }
+
+    .single-title {
+        padding-bottom: 15px;
+    }
+
+    .single-image img {
+        padding-bottom: 15px;
+        width: 353px;
+        height: 233px;
+    }
+
+    .single-summary {
+        padding-bottom: 32px;
+    }
+
+    .single-summary p {
+        font-size: 14px;
+    }
+
+    .table-content {
+        width: 100%;
+        height: 100%;
+        padding: 20px 25px;
+        margin-bottom: 35px;
+    }
+
+    .single-content {
+        margin-bottom: 68px;
+    }
+
+    .single-content h3 {
+        font-size: 20px;
+    }
+
+    .single-content p,
+    .single-content li {
+        font-size: 14px;
+    }
+
+    .small-pin {
+        position: absolute;
+        left: 20px;
+        bottom: -79px;
+    }
+
+}

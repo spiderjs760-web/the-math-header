@@ -1,0 +1,266 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Noto Serif JP";
+    transition: all .3s;
+    font-weight: 700;
+}
+
+:root {
+    --primary1: #1F1F1F;
+    --primary2: #606060;
+    --primary3: #A9A9A9;
+    --primary4: #E7E7E7;
+    --primary5: #F1F1F1;
+    --primary6: #F8F8F6;
+    --primary7: #FFFFFF;
+
+    --main1: #262B38;
+    --main2: #536278;
+    --main3: #E6EEF7;
+    --main4: #83BAFF;
+    --main5: #F8F2DC;
+    --main6: #E9D074;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+a {
+    text-decoration: none;
+    color: var(--primary7);
+}
+
+button {
+    cursor: pointer;
+}
+
+.container {
+    padding-inline: 150px;
+    width: 100%;
+    position: relative;
+}
+
+.mathematics-column{
+    width: 76%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.single-page {
+    max-width: 1440px;
+    min-width: 392px;
+    margin: 0 auto;
+    padding: 98px 0 96px;
+}
+
+.single-header {
+    font-size: 32px;
+    font-weight: 700;
+    padding-bottom: 58px;
+    color: #262B38;
+}
+
+.single-articles {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 47px;
+    width: 100%;
+}
+
+.single-title {
+    width: 100%;
+    padding-bottom: 30px;
+}
+
+.single-title-small{
+    margin-bottom: 16px;
+}
+
+.single-title-small span {
+    font-size: 14px;
+}
+
+.title-small-column {
+    padding: 8px 12px;
+    color: #FFFFFF;
+    background-color: #262B38;
+    /* background-color: #1F1F1F; */
+}
+
+.title-small-text {
+    color: #b1b1b1;
+}
+
+.single-title-big {
+    font-size: 28px;
+    padding-inline: 18px;
+    color: #1F1F1F;
+    border-left: 4px solid #1F1F1F;
+}
+
+.single-image{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.single-image img {
+    width: 100%;
+    max-width: 812px;
+    max-height: 536px;
+    padding-bottom: 38px;
+}
+
+.single-summary{
+    padding-bottom: 50px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.single-summary p{
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.table-content {
+    width: 100%;
+    max-width: 812px;
+    /* max-height: 388px; */
+    padding: 22px 26px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 24px;
+    margin-bottom: 77px;
+    background-color: #d9d9d9 ;
+}
+
+.table-content h3 {
+    width: 100%;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 500;
+    color: #1F1F1F;
+}
+
+.table-content h3 span {
+    color: #999;
+}
+
+.table-content p {
+    font-size: 13px;
+    font-weight: 700;
+    color: #536278;
+}
+
+.single-content{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 24px;
+    margin-bottom: 75px;
+}
+
+.single-content h3{
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.single-content ul{
+    padding-left: 16px;
+}
+
+.single-content p, .single-content li{
+    font-size: 15px;
+    font-weight: 500;
+}
+
+
+
+
+.popular-articles {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.view-extra {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 10px;
+}
+
+.view-extra-border {
+    padding-block: 20px;
+    border-top: 1px solid #d9d9d9;
+    border-bottom: 1px solid #d9d9d9;
+}
+
+.view-extra-header {
+    font-size: 16px;
+    font-weight: 700;
+    padding-bottom: 10px;
+    color: #1F1F1F;
+}
+
+.view-article {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.view-article img {
+    width: 54px;
+    height: 54px;
+}
+
+.view-text p:first-child {
+    font-size: 12px;
+    font-weight: 700;
+    color: #1F1F1F;
+}
+
+.view-text p:last-child {
+    font-size: 10px;
+    font-weight: 700;
+    color: #B1B1B1;
+}
+
+.view-extra p {
+    font-size: 10px;
+    font-weight: 500;
+}
+
+.pagination {
+    height: 45px;
+    width: 200px;
+    background-color: var(--main6);
+}
+
+.small-pin {
+    position: absolute;
+    left: 68px;
+    bottom: -76px;
+    font-size: 13px;
+}
